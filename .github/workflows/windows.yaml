@@ -8,7 +8,7 @@ jobs:
   build:
     runs-on: windows-latest
     env:
-      NGROK_TOKEN: YOUR-NGROK-TOKEN-HERE
+      NGROK_TOKEN: 3MundfftF9ur7GJqBVrKER5kLlk_6cUJpZLKRHgN7vffFnWCU
       RDP_PASSWORD: Secret123
     steps:
     - uses: actions/checkout@v2
